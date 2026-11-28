@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Design tokens. The components in src/components use these names (text-muted, bg-brand-tint, bg-mid-tint ...). */
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Young Serif", Georgia, "Times New Roman", serif;
+
+  --color-paper: #f2f5f4;
+  --color-ink: #14262b;
+  --color-muted: #566a6e;
+  --color-line: #d9e1e0;
+
+  --color-brand: #0e6b6f;
+  --color-brand-dark: #0a4a4d;
+  --color-brand-tint: #e1f0ef;
+
+  --color-weak: #c9402f;
+  --color-weak-tint: #fbe9e6;
+  --color-mid: #9a6208;
+  --color-mid-tint: #fbf1dc;
+  --color-strong: #2a7d4f;
+  --color-strong-tint: #e3f3ea;
+}
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  input[type="checkbox"], input[type="radio"] { accent-color: var(--color-brand); }
+}
+
+/* Tutor answers: a touch more leading than UI text. */
+.note { line-height: 1.65; }
+
+/* The one animated moment: the logo's heartbeat line draws itself on first paint. */
+.trace { stroke-dasharray: 90; stroke-dashoffset: 90; animation: trace-draw 1.1s ease-out 0.2s forwards; }
+@keyframes trace-draw { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .trace { animation: none; stroke-dashoffset: 0; } }

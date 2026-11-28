@@ -1,0 +1,37 @@
+Chapter 5: Cell Division
+
+5.1 The Cell Cycle
+
+The cell cycle is the ordered series of events through which a cell grows and divides. It has two main parts, interphase and the mitotic phase. Interphase has three stages: G1, when the cell grows, S phase, when DNA is replicated, and G2, when the cell prepares for division. Cells that stop dividing enter a resting stage called G0. Checkpoints in the cycle make sure DNA is undamaged before the cell divides.
+
+5.2 Mitosis
+
+Mitosis produces two genetically identical daughter cells, each with the same number of chromosomes as the parent cell. Its stages are prophase, metaphase, anaphase and telophase. In prophase the chromosomes condense and the nuclear envelope breaks down. In metaphase the chromosomes line up at the equator of the cell. In anaphase the sister chromatids are pulled apart toward opposite poles. In telophase two new nuclear envelopes form, and cytokinesis then divides the cytoplasm. Mitosis is used for growth and repair of tissues.
+
+5.3 Meiosis
+
+Meiosis produces four genetically different haploid cells, each with half the chromosome number of the parent cell. It involves two rounds of division, called meiosis I and meiosis II. Crossing over occurs in prophase I, when homologous chromosomes exchange segments of DNA. Crossing over and independent assortment of chromosomes create genetic variation. In humans meiosis takes place in the testes and ovaries to form gametes, and a human gamete has 23 chromosomes.
+
+5.4 Mitosis versus Meiosis
+
+Mitosis has one division, whereas meiosis has two divisions. Mitosis gives two diploid cells, but meiosis gives four haploid cells. The daughter cells of mitosis are identical to the parent, while those of meiosis are genetically different. Mitosis happens in body cells, and meiosis happens only in reproductive cells.
+
+
+Chapter 6: DNA and Protein Synthesis
+
+6.1 Structure of DNA
+
+DNA is a double helix made of two strands of nucleotides, as described by Watson and Crick in 1953. Each nucleotide contains a phosphate group, a deoxyribose sugar and one of four nitrogenous bases. The bases are adenine, thymine, guanine and cytosine. Adenine pairs with thymine through two hydrogen bonds, and guanine pairs with cytosine through three hydrogen bonds. The two strands run in opposite directions, which is called antiparallel.
+
+6.2 DNA Replication
+
+DNA replication is semi-conservative, meaning each new DNA molecule has one old strand and one new strand. The enzyme helicase unwinds the double helix by breaking hydrogen bonds between the bases. DNA polymerase adds new nucleotides to the growing strand in the 5 prime to 3 prime direction. The leading strand is made continuously, while the lagging strand is made in short pieces called Okazaki fragments. The enzyme DNA ligase joins the Okazaki fragments together. Meselson and Stahl proved the semi-conservative model in 1958.
+
+6.3 Transcription
+
+Transcription is the process of making a messenger RNA copy of a gene, and it takes place in the nucleus of eukaryotic cells. The enzyme RNA polymerase binds to a region called the promoter and builds the mRNA strand. In RNA, the base uracil replaces thymine. In eukaryotes, the pre-mRNA is processed by removing introns, which are non-coding sequences, and joining the exons, which are coding sequences. A cap and a poly-A tail are also added before the mRNA leaves the nucleus.
+
+6.4 Translation
+
+Translation is the process of building a protein from the information in mRNA, and it takes place on ribosomes in the cytoplasm. The mRNA is read in groups of three bases called codons, and each codon codes for one amino acid. Transfer RNA molecules carry amino acids to the ribosome, and each tRNA has an anticodon that pairs with a codon. The start codon is AUG, which codes for methionine. Translation stops when the ribosome reaches a stop codon such as UAA, UAG or UGA. The amino acids are joined by peptide bonds to form a polypeptide chain.
+

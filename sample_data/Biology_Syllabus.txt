@@ -1,0 +1,38 @@
+Class 11 Biology Syllabus: Cell and Energy
+
+1. Cell Structure and Organelles
+1.1 Cell Theory
+1.2 Prokaryotic and Eukaryotic Cells
+1.3 Organelles and Their Functions
+1.4 Plant Cell Specific Structures
+
+2. Photosynthesis
+2.1 Overview of Photosynthesis
+2.2 Light Reaction
+2.3 Calvin Cycle
+2.4 Factors Affecting Photosynthesis
+
+3. Cellular Respiration
+3.1 Overview of Cellular Respiration
+3.2 Glycolysis
+3.3 Krebs Cycle
+3.4 Electron Transport Chain
+3.5 Anaerobic Respiration and Fermentation
+
+4. Enzymes
+4.1 What Are Enzymes
+4.2 Mechanism of Enzyme Action
+4.3 Factors Affecting Enzyme Activity
+4.4 Enzyme Inhibition
+
+5. Cell Division
+5.1 The Cell Cycle
+5.2 Mitosis
+5.3 Meiosis
+5.4 Mitosis versus Meiosis
+
+6. DNA and Protein Synthesis
+6.1 Structure of DNA
+6.2 DNA Replication
+6.3 Transcription
+6.4 Translation
