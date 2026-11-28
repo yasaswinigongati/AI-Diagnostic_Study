@@ -1,39 +1,19 @@
-# GapFinder AI
+## AI-Study
+A study app that finds what you don't know. Upload your syllabus, notes and past papers, take a quiz made from your own notes, and get a gap report and a revision plan that updates as you improve.
 
-A study app that tests you before you ask anything. You upload your syllabus, notes and past papers; it quizzes you from your own material, shows which topics are weak, and plans your revision around them.
-
-Upload → quiz → gap report → plan → retake → plan updates itself.
-
-## Run it
-
-```bash
+Run
+bash
 ./run.sh
-```
 
-Open http://localhost:8000 and log in with `student@demo.com` / `demo123`. The demo account already has a Biology course and two quiz attempts, so every page has data. Take a third quiz and watch the plan change.
+Open http://localhost:8000 and log in with student@demo.com / demo123. The demo account has a sample Biology course and two attempts already done.
 
-Needs Python 3.10+ and Node 18+. Tests: `pytest tests`.
+How it works
+Notes are split into chunks tagged with file and page, and stored in ChromaDB.
+Every quiz question and tutor answer first retrieves the closest chunks, then writes only from those. Citations come from the chunk's label, not the model.
+Topics are Weak (under 50%), Medium (50–79%) or Strong (80%+).
+Priority = (1 - accuracy) × (1 + 0.2 × past-paper questions). The plan schedules the highest priority first and rebuilds after every quiz.
+AI
 
-## How it works
+Runs offline by default. Add GEMINI_API_KEY to .env to use Gemini (untested).
 
-**Retrieval and generation are separate.** Your files are split into chunks (with file, page and section) and stored in ChromaDB, one collection per user. To write a question or an answer, the app first searches for the 3 to 5 closest chunks of your notes, then gives only those to the model. Citations come from the chunk's saved label, not from the model, so it can't invent a page. If nothing relevant is found, the tutor says your material doesn't cover it.
-
-**Gap report.** Below 50% accuracy is weak, 50–79% medium, 80%+ strong. Each topic gets a written reason built from the questions you missed.
-
-**Priority** = `(1 - accuracy) × (1 + 0.2 × past-paper questions on that topic)`. Weak, exam-heavy topics come first.
-
-**Plan.** Priority becomes minutes, spread over your days. Big topics get a study block plus a practice block a couple of days later, using that topic's past-paper questions. Mastered topics drop out, and the last day is a retake. Submitting a quiz rebuilds the plan and lists what changed.
-
-## AI or no AI
-
-With no API key it runs fully offline (local embeddings, simple fill-in-the-term questions). Put a `GEMINI_API_KEY` in `.env` and Gemini writes the questions, grading, reasons and tutor answers instead. Retrieval and citations work the same either way. I only tested the offline mode.
-
-## Layout
-
-`backend/` FastAPI, SQLite, ChromaDB, the quiz and plan logic · `frontend/` React + Tailwind · `sample_data/` the demo course · `tests/` API tests
-
-## Limits
-
-- Scanned PDFs aren't supported (no OCR).
-- Login is a plain demo token, not production auth.
-- No teacher view yet.
+Stack: FastAPI, SQLite, ChromaDB, React, Tailwind
