@@ -17,3 +17,8 @@ AI
 Runs offline by default. Add GEMINI_API_KEY to .env to use Gemini (untested).
 
 Stack: FastAPI, SQLite, ChromaDB, React, Tailwind
+
+cd frontend
+npm run dev
+
+python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000
