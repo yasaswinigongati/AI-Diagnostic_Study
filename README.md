@@ -55,5 +55,3 @@ Configure these environment variables, then redeploy both services:
 Attach a persistent Render disk mounted at `/var/data` and set `STORAGE_DIR=/var/data` so demo data survives restarts. After the disk is mounted, run `python -m backend.seed_demo` once in the Render Shell to create and populate the demo account.
 
 Check `https://ai-diagnostic-study.onrender.com/api/health` to verify the API. The Render root URL may return 404 when only the backend is deployed; that is expected.
-
-https://ai-diagnostic-study.onrender.com
