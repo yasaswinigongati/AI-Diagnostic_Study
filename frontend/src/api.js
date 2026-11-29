@@ -1,5 +1,6 @@
 // Thin fetch wrapper used by every page. The token lives in localStorage when the browser allows it.
 let memoryToken = null;
+const apiBaseUrl = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
 
 export const tokenStore = {
   get() {
@@ -24,7 +25,7 @@ export async function api(path, { method = "GET", body, form } = {}) {
   }
   let res;
   try {
-    res = await fetch(`/api${path}`, { method, headers, body: payload });
+    res = await fetch(`${apiBaseUrl}/api${path}`, { method, headers, body: payload });
   } catch {
     throw new Error("Can't reach the server. Check that the backend is running on port 8000.");
   }

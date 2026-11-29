@@ -43,8 +43,17 @@ npm run dev
 
 Open the URL Vite prints, usually http://localhost:5173.
 
-## Deploy the backend to Vercel
+## Hosted demo
 
-The Vercel project should use the repository root as its Root Directory. The
-`pyproject.toml` configuration points Vercel to the FastAPI application at
-`backend.main:app`.
+The frontend is hosted on [Vercel](https://frontend-rho-rose-71.vercel.app/) and the API is hosted on [Render](https://ai-diagnostic-study.onrender.com).
+
+Configure these environment variables, then redeploy both services:
+
+- **Vercel:** `VITE_API_BASE_URL=https://ai-diagnostic-study.onrender.com`
+- **Render:** `FRONTEND_ORIGINS=https://frontend-rho-rose-71.vercel.app`
+
+Attach a persistent Render disk mounted at `/var/data` and set `STORAGE_DIR=/var/data` so demo data survives restarts. After the disk is mounted, run `python -m backend.seed_demo` once in the Render Shell to create and populate the demo account.
+
+Check `https://ai-diagnostic-study.onrender.com/api/health` to verify the API. The Render root URL may return 404 when only the backend is deployed; that is expected.
+
+https://ai-diagnostic-study.onrender.com

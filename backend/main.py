@@ -1,6 +1,7 @@
 """FastAPI entry point.  Run:  uvicorn backend.main:app --reload --port 8000"""
 from __future__ import annotations
 
+import os
 import secrets
 import tempfile
 from contextlib import asynccontextmanager
@@ -28,7 +29,13 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(title="GapFinder AI", version="1.0.0", lifespan=lifespan)
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"], allow_methods=["*"], allow_headers=["*"])
+frontend_origins = [origin.strip() for origin in os.getenv("FRONTEND_ORIGINS", "").split(",") if origin.strip()]
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173", *frontend_origins],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 
 # ------------------------------------------------------------------ auth
