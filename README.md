@@ -44,6 +44,5 @@ npm run dev
 Open the URL Vite prints, usually http://localhost:5173.
 
 ## Hosted demo
-
-The frontend is hosted on [Vercel](https://frontend-rho-rose-71.vercel.app/) and the API is hosted on [Render](https://ai-diagnostic-study.onrender.com).
-
+https://ai-diagnostic-study.vercel.app/#/ - frontend
+https://ai-diagnostic-study.onrender.com  - backend
