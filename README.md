@@ -45,6 +45,4 @@ Open the URL Vite prints, usually http://localhost:5173.
 
 ## Deploy the backend to Vercel
 
-The Vercel project should use the repository root as its Root Directory. The
-`pyproject.toml` configuration points Vercel to the FastAPI application at
-`backend.main:app`.
+https://frontend-rho-rose-71.vercel.app/
