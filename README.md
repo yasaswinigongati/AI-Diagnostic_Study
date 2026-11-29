@@ -44,5 +44,4 @@ npm run dev
 Open the URL Vite prints, usually http://localhost:5173.
 
 ## Hosted demo
-https://ai-diagnostic-study.vercel.app/#/ - frontend
-https://ai-diagnostic-study.onrender.com  - backend
+https://ai-diagnostic-study.vercel.app/#/ 
